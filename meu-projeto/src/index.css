@@ -1,0 +1,169 @@
+body {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+  background-color: #B3D4E6;
+  color: #ffffff;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h3 {
+  display: block;
+  text-align: center;
+}
+
+p {
+  display: block;
+  margin: 0 auto;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.msg-erro{
+  display: block;
+  margin: 0 auto;
+  margin-top: 5px;
+  font-size: 13px;
+  color: #ff0000;
+  font-weight: bold;
+}
+
+.div-centralizada {
+  border-radius: 15px;
+  width: 250px;
+  padding: 20px;
+  background: #000000;
+  opacity: 80%;
+}
+
+.tela{
+  text-align: right;
+  margin-right: 25px;
+  margin-top: 30px;
+  font-size: 35px;
+  height: 50px;
+}
+
+.teclado{
+  display: flex;
+  gap: 8px;
+  padding: 15px;
+  flex-direction: column;
+  border: node;
+  border-radius: 10px;
+}
+
+.texto {
+  background: transparent;
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: 40px;
+  font-size: 20px;
+  border-style: none;
+  border: none;
+  border-bottom: 1px solid #ffffff;
+  outline: none;
+  color: #ffffff;
+
+}
+
+.botaoNum{
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;/**/
+  cursor: pointer;
+  height: 50px;
+  width: 45px;
+  background: #ffffff;
+  border-radius: 5px;
+  border: none;
+}
+
+.botaoResul{
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;/**/
+  cursor: pointer;
+  height: 50px;
+  width: 100px;
+  background: #db2525;
+  border-radius: 5px;
+  border: none;
+}
+
+.botaoOp{
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;/**/
+  cursor: pointer;
+  height: 50px;
+  width: 45px;
+  border-radius: 5px;
+  color: #ffffff;
+  background: #3a3a3a;
+  border:outset 0.5px #ffffff;
+}
+
+hr{
+  width: 200px;
+  border-top: 1px solid #000000;
+}
+
+.linha {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.botaoEnvia {
+  align-items: center;
+  margin: 0 auto;
+  display: block;
+  padding: 10px 20px;
+  margin-top: 10px;
+
+  border-style: none;
+  border-radius: 10px;
+  color: white;
+  background: #007bff;
+  cursor: pointer;
+}
+
+.botaoEnvia:hover {
+  background: #0051a8;
+  border-style: unset;
+  border-color: #ffffff;
+}
+
+.botaoNum:active{
+  transform: translateY(1px);
+  background: #acacac;
+}
+
+.input-erro {
+  background: transparent;
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: 40px;
+  font-size: 20px;
+  border-style: none;
+  border: none;
+  border-bottom: 1px solid #ff0000;
+  outline: none;
+  color: #ffffff;
+}
