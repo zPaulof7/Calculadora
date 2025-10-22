@@ -17,28 +17,44 @@ function App() {
 
     }else if(digito === "c"){
       setTela("0")
+
     }else if(digito === "="){
       if(op !== null){
         calcula(parseFloat(tela), op);
+
       }else{
         calcula(parseFloat(tela), "=")
       }
 
-    }else if(digito === "CE"){
+    }
+    else if(digito === "CE"){
+      
       setTela("0");
       setNum(null);
       setOp(null);
 
-    }else if(digito === "+" || digito === "-" || digito === "x" || digito === "/"){
+    }
+    else if(digito === "+" || digito === "-" || digito === "x" || digito === "/"){
       setOp(digito)
+
       if(num === null){
         setNum(parseFloat(tela))
         setTela("0")
+
       }else{
         calcula(parseFloat(tela), digito)
       }
       
-    }else{
+    }
+    else if(digito === "inv"){
+      if(tela !== "0" && tela !== "Error"){
+        funcaoEspecial(parseFloat(tela), digito);
+      }else{
+        setTela("Error");
+        concat("CE");
+      }
+    }
+    else{
       setTela(tela + digito.toString())
     }
   }
@@ -70,6 +86,25 @@ function App() {
     setTela(resultado.toString())
   }
 
+  function funcaoEspecial(n2, operacao){
+    let resultado;
+
+    switch(operacao){
+      case "inv":
+        if(n2 === 0){
+          setTela("1/div, div != 0");
+          return;
+        }else{
+          resultado = 1/n2;
+        }
+        break;
+      default:
+        return;
+    }
+    setNum(resultado);
+    setTela(resultado.toString());
+  }
+
   return (
     <>
       <div className="container">
@@ -90,9 +125,14 @@ function App() {
               onClick={() => concat("<")}>AP</button>
             </div>
             <div className='linha'>
-              <button className='botaoOp'>1/x</button>
-              <button className='botaoOp'>^2</button>
-              <button className='botaoOp'>sqr</button>
+              <button className='botaoOp'
+              onClick={() => concat("inv")}>1/x</button>
+              
+              <button className='botaoOp'
+              onClick={() => concat("^2")}>^2</button>
+              
+              <button className='botaoOp'
+              onClick={() => concat("r")}>sqr</button>
 
               <button className='botaoOp'
               onClick={() => concat("/")}>/</button>

@@ -154,6 +154,11 @@ hr{
   background: #acacac;
 }
 
+.botaoOp:active{
+  transform: translateY(1px);
+  background: #141414;
+}
+
 .input-erro {
   background: transparent;
   display: block;
